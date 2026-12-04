@@ -1,0 +1,12 @@
+# Archivos compilados de Java
+*.class
+out/
+target/
+
+# Configuración local de IntelliJ IDEA
+.idea/
+*.iml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
